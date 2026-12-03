@@ -1,0 +1,11 @@
+# Corrected phrases retain all source anchors
+
+A multiword transcript correction displays the replacement at the first recognized word. Its remaining source anchors retain empty display text. Those anchors still represent media and must travel with the visible phrase when the user cuts, restores, corrects or assigns a speaker.
+
+Schema 1 therefore has an optional `edits.correction_ranges` list. For example, `[{"start_id":1,"end_id":3}]` ties original word IDs 1, 2 and 3 to one corrected phrase. The original words, source times and recognition text remain unchanged. The separate `edits.corrections` map stores replacement text at ID 1 and empty strings at IDs 2 and 3.
+
+Selecting any anchor in this group expands the operation to all three IDs. A correction spanning two groups first expands its selection, requires a continuous source range, then replaces the intersecting groups atomically. Each edit preserves the previous full edit state for undo and redo. The list is saved in the native project and validated in both current state and historical snapshots. Loading older schema 1 data without the optional list remains supported; the app does not guess which older blank words were intended as a group.
+
+The derived view exposes `correction_group_ids`, `correction_range_start` and `correction_range_end` on every word. Ungrouped words expose their own ID and source times. Grouped words expose all IDs, the first source start and the maximum source end among the group. The UI can select the full phrase and show its full context without replacing original recognition timing. Captions include every anchor and use this full end, clipped to the retained media range. Manual cut-boundary adjustments can still trim part of a phrase; their rendered preview remains the review step for that deliberate media edit.
+
+`tests/test_correction_ranges.py` uses synthetic 8-second source anchors. It verifies two-, three- and four-word replacements, cutting a visible phrase, restoring an empty continuation, full caption timing, speaker expansion, replacement of intersecting groups, undo/redo, save/reopen, older schema loading, and rejection of malformed or overlapping groups in current and historical state. These tests establish editing behavior, not recognition or acoustic timing accuracy.

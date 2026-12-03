@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-02T17:18:32.590279+00:00",
+  "product": "Magic Transcript Editor by Magic Hour",
+  "purpose": "License, source and checksum index for the exact released application/model pair. Workflow scope is documented in docs/verification-status.md.",
+  "application": {
+    "license": "MIT",
+    "license_path": "LICENSE",
+    "license_sha256": "2e1fda9ef38f7871f4e65aac450c38b84a3c72166d71d0fce1a44e81c4b16169",
+    "product_source_commit": "d73b361a5d0f79e66bc61d4722e07a3224df60d9",
+    "archive_path": "magic-transcript-editor-linux-aarch64-app.tar.gz",
+    "archive_sha256": "60d4e355e2f499d2cebcf827beed65c280839888f8ba4d9bbb1116a557a1fc1c",
+    "application_manifest_sha256": "0324ead611690f7e3394df8b69498ab0fb6e8e6005aa3507e50493e216d9e9e5",
+    "original_code_and_assets": true,
+    "archive_url": "https://github.com/magichourhq/magic-transcript-editor/releases/download/v0.1.0/magic-transcript-editor-linux-aarch64-app.tar.gz"
+  },
+  "model_pack": {
+    "pack_id": "magic-transcript-editor-en-small-q5_1-v1",
+    "archive_path": "magic-transcript-editor-linux-aarch64-model-pack.tar.gz",
+    "archive_sha256": "29bf5489173b49dc9ab3a650fd8b23687be0cd83c8a6d31aca4033f17c2629b3",
+    "manifest_path": "model-pack/manifest.json",
+    "manifest_sha256": "767d3bee81c9724e1ad4e6cfb76ca110d7c3042ac01706ed4478ac15a84818e2",
+    "payload_files": [
+      {
+        "path": "whisper-cli",
+        "role": "runtime",
+        "size_bytes": 4525648,
+        "sha256": "1498566c88780a79c31c155e7f6b8d41ef83cbfea9af90b41b4a67a7a1f58af1",
+        "license": "MIT AND (GPL-3.0-or-later WITH GCC-exception-3.1)"
+      },
+      {
+        "path": "ggml-small.en-q5_1.bin",
+        "role": "model",
+        "size_bytes": 190098681,
+        "sha256": "bfdff4894dcb76bbf647d56263ea2a96645423f1669176f4844a1bf8e478ad30",
+        "license": "MIT"
+      },
+      {
+        "path": "source/whisper.cpp-96ec4d9823e9d0211944172da35f9f29134af990.tar.gz",
+        "role": "runtime-corresponding-source",
+        "size_bytes": 10070481,
+        "sha256": "4d46e659151f31535b3947e322a58b0c604d3cbe93dfb284294e989a19d25ad7",
+        "license": "MIT"
+      },
+      {
+        "path": "licenses/whisper.cpp-MIT.txt",
+        "role": "license-notice",
+        "size_bytes": 1078,
+        "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+        "license": "MIT"
+      },
+      {
+        "path": "licenses/openai-whisper-MIT.txt",
+        "role": "license-notice",
+        "size_bytes": 1063,
+        "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+        "license": "MIT"
+      },
+      {
+        "path": "model-sources.json",
+        "role": "pinned-provenance",
+        "size_bytes": 2977,
+        "sha256": "8a333d570140c51a08b7c613cba80e62fcbf6e5f667332ff2fe537c60e410f2b",
+        "license": "MIT"
+      },
+      {
+        "path": "licenses/GCC-runtime-copyright.txt",
+        "role": "license-notice",
+        "size_bytes": 69100,
+        "sha256": "08c6f3dee4c19aa1e57eb7d4ad45829b2e99656313bd07fa0922e2553f500be5",
+        "license": "GPL-3.0-or-later WITH GCC-exception-3.1"
+      },
+      {
+        "path": "licenses/GPL-3.0.txt",
+        "role": "license-notice",
+        "size_bytes": 35149,
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "license": "GPL-3.0-or-later"
+      },
+      {
+        "path": "licenses/GCC-Runtime-Library-Exception-3.1.txt",
+        "role": "license-notice",
+        "size_bytes": 3323,
+        "sha256": "28e85c5aa4af9b4f1dfe6b4817aa3eefb3eaaee7fd735045016f29ccf50276a1",
+        "license": "GCC-exception-3.1"
+      }
+    ],
+    "model": {
+      "path": "ggml-small.en-q5_1.bin",
+      "name": "Whisper small.en Q5_1",
+      "language": "en",
+      "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small.en-q5_1.bin",
+      "size_bytes": 190098681,
+      "sha256": "bfdff4894dcb76bbf647d56263ea2a96645423f1669176f4844a1bf8e478ad30",
+      "license": "MIT"
+    },
+    "runtime": {
+      "path": "whisper-cli",
+      "size_bytes": 4525648,
+      "sha256": "1498566c88780a79c31c155e7f6b8d41ef83cbfea9af90b41b4a67a7a1f58af1",
+      "version": "v1.9.6",
+      "commit": "96ec4d9823e9d0211944172da35f9f29134af990",
+      "compiled_license_expression": "MIT AND (GPL-3.0-or-later WITH GCC-exception-3.1)",
+      "cpu_only": true,
+      "host_native_instructions": false,
+      "source_url": "https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/96ec4d9823e9d0211944172da35f9f29134af990",
+      "source_archive_sha256": "4d46e659151f31535b3947e322a58b0c604d3cbe93dfb284294e989a19d25ad7",
+      "static_gcc_runtime_provenance": {
+        "license": "GPL-3.0-or-later WITH GCC-exception-3.1",
+        "libraries": [
+          {
+            "archive": "/usr/lib/gcc/aarch64-linux-gnu/13/libstdc++.a",
+            "archive_sha256": "9704d2aa1d2231e3c66e730a34fc75de02393c10125565b67d933d93b6937a42",
+            "package": "libstdc++-13-dev:arm64",
+            "package_version": "13.3.0-6ubuntu2~24.04.1",
+            "copyright_path": "/usr/share/doc/gcc-13-base/copyright",
+            "copyright_sha256": "08c6f3dee4c19aa1e57eb7d4ad45829b2e99656313bd07fa0922e2553f500be5"
+          },
+          {
+            "archive": "/usr/lib/gcc/aarch64-linux-gnu/13/libgcc.a",
+            "archive_sha256": "4bc354241987926aa0489ba1d925e8b10356556323307944f08209f370a28ad6",
+            "package": "libgcc-13-dev:arm64",
+            "package_version": "13.3.0-6ubuntu2~24.04.1",
+            "copyright_path": "/usr/share/doc/gcc-13-base/copyright",
+            "copyright_sha256": "08c6f3dee4c19aa1e57eb7d4ad45829b2e99656313bd07fa0922e2553f500be5"
+          },
+          {
+            "archive": "/usr/lib/gcc/aarch64-linux-gnu/13/libgcc_eh.a",
+            "archive_sha256": "ba85797b21e8eb241afccce977b0b2ca607a9764e3ae15bb966415824a8ee8a4",
+            "package": "libgcc-13-dev:arm64",
+            "package_version": "13.3.0-6ubuntu2~24.04.1",
+            "copyright_path": "/usr/share/doc/gcc-13-base/copyright",
+            "copyright_sha256": "08c6f3dee4c19aa1e57eb7d4ad45829b2e99656313bd07fa0922e2553f500be5"
+          }
+        ],
+        "exception_source": "Exact exception text extracted from the retained system package copyright file",
+        "official_reference": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/license.html"
+      }
+    },
+    "platform": {
+      "system": "Linux",
+      "release": "7.0.0-1017-azure",
+      "architecture": "aarch64",
+      "libc": [
+        "glibc",
+        "2.39"
+      ]
+    },
+    "network_policy": "Application inference must use these local paths. No automatic download or remote fallback.",
+    "notices": "All five exact notice files listed in payload_files travel in the pack. Do not describe the whole compiled recognizer as MIT-only.",
+    "archive_url": "https://github.com/magichourhq/magic-transcript-editor/releases/download/v0.1.0/magic-transcript-editor-linux-aarch64-model-pack.tar.gz"
+  },
+  "nested_source_samples": {
+    "location": "Unchanged whisper.cpp corresponding-source tar.gz inside model pack; not application demo media.",
+    "members": [
+      {
+        "path": "samples/jfk.wav",
+        "size_bytes": 352078,
+        "sha256": "59dfb9a4acb36fe2a2affc14bacbee2920ff435cb13cc314a08c13f66ba7860e"
+      },
+      {
+        "path": "bindings/go/samples/jfk.wav",
+        "size_bytes": 352078,
+        "sha256": "59dfb9a4acb36fe2a2affc14bacbee2920ff435cb13cc314a08c13f66ba7860e"
+      },
+      {
+        "path": "samples/jfk.mp3",
+        "size_bytes": 76447,
+        "sha256": "20d3323a2bcce6f25498b8911a397503a0a99fa92b6ba58d62788cb42b6e5459"
+      }
+    ],
+    "rights_record": "https://www.jfklibrary.org/asset-viewer/archives/jfkwha-001",
+    "provenance_addendum_path": "evidence/final-candidate-audit/upstream-sample-rights.md",
+    "provenance_addendum_sha256": "7d37d85cc65111dfbc7f8d924d1308f3b4ef3589b9102c70381c7ce084a8e752",
+    "basis_and_limit": "Official government-recording/public-domain record plus measured audio fingerprint supports same-performance identification in a different encoding/master. This is an inference; historical conversion chain is unknown. Exact measurements and limits are retained in the addendum."
+  },
+  "interview_and_derived_outputs": {
+    "license": "CC-BY-3.0",
+    "separate_from_application_and_model_archives": true,
+    "source": "https://www.singularityweblog.com/richard-stallman-singularity-free-software/",
+    "fixture_sha256": "e0f2f50065a8cbd9dfd3560bfb9f28443a030f1b249e2a3897c8edaf24f4565f",
+    "attribution_and_modifications": "Retain ATTRIBUTION.txt in the delivered interview folder and the native archive; frozen fixture and extraction details are in benchmark/fixture-plan.md. No speaker/publisher endorsement is implied."
+  },
+  "inspected_not_incorporated": [
+    {
+      "repository": "https://github.com/bugbakery/audapolis",
+      "commit": "e82659e33d931d1549a53750a7042596b6908439",
+      "inspected_license_label": "AGPL-3.0",
+      "copied_code_or_assets": false
+    },
+    {
+      "repository": "https://github.com/octimot/StoryToolkitAI",
+      "commit": "91ab42b11f509aa84bb3801a5a1ba31cf5cf74cb",
+      "inspected_license_label": "GPL-3.0",
+      "copied_code_or_assets": false
+    }
+  ],
+  "component_decisions": "docs/component-review.md",
+  "not_bundled": [
+    "FFmpeg/ffprobe",
+    "Python and system shared libraries",
+    "Browser",
+    "Shotcut",
+    "Descript or proprietary recognition/cleanup models",
+    "Gated diarization weights",
+    "Synthetic pronunciation-test media"
+  ],
+  "platform_and_quality_limits": [
+    "English local model and manual speaker assignment",
+    "Ubuntu24.04aarch64 supplied runtime; only actual retained installation receipts support tested-platform claims",
+    "No fresh OS provisioning, macOS or Windows installation pass",
+    "No human WER, listening, original lip-sync or proprietary recognition/cleanup parity result"
+  ]
+}

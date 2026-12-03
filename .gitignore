@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.venv*/
+node_modules/
+.next/
+build/
+.build/
+model-pack
+runtime-pack/
+data/
+dist/
+benchmark/*.mp4
+benchmark/*.webm
+evidence/*.mp4
+evidence/*.wav
+evidence/**/*.mp4
+evidence/**/*.wav
+*.partial
+*.mhte
+evidence/**/browser-profile*/
+
+# Task-owned browser/media QA artifacts
+tests/browser-smoke/
+receipts/ui/fixture-8s.mp4
+receipts/ui/*.webm
+
+# Local browser captures and verification receipts
+receipts/

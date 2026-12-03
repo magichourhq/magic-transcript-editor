@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-12-02T08:32:03.751167+00:00",
+  "started_epoch": 1796200323.751296,
+  "required_implementation_testing_seconds": 43200,
+  "earliest_completion_at_utc": "2026-12-02T20:32:03.751167+00:00",
+  "phase_boundaries_utc": [
+    "2026-12-02T12:32:03.751167+00:00",
+    "2026-12-02T16:32:03.751167+00:00",
+    "2026-12-02T20:32:03.751167+00:00"
+  ],
+  "status": "implementing",
+  "prebuild_freeze": {
+    "docs/reference-workflow.md": "5b32c0db5cd8c67fcbd0276a8da05075f9cb415bc068973d8503552f59be2fb9",
+    "benchmark/fixture-manifest.json": "cf8a1b61e9066fdfd4f2eb1451fabde05b00d2f46ca82e7441d389d174077aa9",
+    "benchmark/fixture-plan.md": "264cf7ed1a5002fbb09486d21430cdac348c8f228e403d54315b01d3199c87d7",
+    "benchmark/export-contract.md": "e6c17431e51dd8aceeba3232610e63348fd3b40b22c5d06e9a1755853fc38ce2",
+    "docs/component-review.md": "3d4399b20bd72648ea1bd9d2ad37dcbefa83f7bae1c5576c403c685933811b79",
+    "licenses/model-sources.json": "8a333d570140c51a08b7c613cba80e62fcbf6e5f667332ff2fe537c60e410f2b"
+  },
+  "note": "Actual elapsed clock. Do not claim 12 hours before completion; retain actual implementation/test receipts and unverified gaps."
+}

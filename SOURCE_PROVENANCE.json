@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "product_source_commit": "d73b361a5d0f79e66bc61d4722e07a3224df60d9",
+  "local_delivery_commit": "70a6076339c6e42460a2fc0ac466366ca456d6e2",
+  "publication": "New public source snapshot; application bytes unchanged. Public docs adapted and source packaging retains public manifests/notices; local checkpoints and browser logs excluded.",
+  "application_files": [
+    {
+      "path": "magic_transcript_editor/__init__.py",
+      "sha256": "17e4ddbda20971003ba8ffc708fa04e00f7a4fff759fb9ca083cae1e43aac4e0",
+      "size_bytes": 106
+    },
+    {
+      "path": "magic_transcript_editor/__main__.py",
+      "sha256": "ddd60a1df996b2b744c45953165711e5afe2711f5f0249f4e98875e1342411df",
+      "size_bytes": 33
+    },
+    {
+      "path": "magic_transcript_editor/child_process.py",
+      "sha256": "b479e1725cfe23e14d791c0527a198abc155e61b8293c99bdf4604b1685c5c76",
+      "size_bytes": 976
+    },
+    {
+      "path": "magic_transcript_editor/domain.py",
+      "sha256": "933a88e4ed0700b4d35bf29719a2badef96b45032588ec66be5bd766f9f02060",
+      "size_bytes": 34042
+    },
+    {
+      "path": "magic_transcript_editor/jobs.py",
+      "sha256": "a9ef7bc6e0a67fb844ecfa11fa921e685ef00227310e12e0d6a6555faf74421e",
+      "size_bytes": 4748
+    },
+    {
+      "path": "magic_transcript_editor/media.py",
+      "sha256": "57d462652603a277ee4194795adf1e486be22068cfb48f8ec2822db28fcefdea",
+      "size_bytes": 41408
+    },
+    {
+      "path": "magic_transcript_editor/playback.py",
+      "sha256": "5d944f415e9df4ea47816ae5bb4ccbf026cb997a3a7aaa64e3afe5b22b34772a",
+      "size_bytes": 12368
+    },
+    {
+      "path": "magic_transcript_editor/server.py",
+      "sha256": "fd5f0719916296f59c471641088c9f5f55a50b1c0975e0217147b1690dff8ae8",
+      "size_bytes": 28331
+    },
+    {
+      "path": "magic_transcript_editor/static/app.js",
+      "sha256": "7478c78c87fea7fefdbeeb8be9de4c86242034fd7f3eec3330b7f6dc752c8aa5",
+      "size_bytes": 65795
+    },
+    {
+      "path": "magic_transcript_editor/static/index.html",
+      "sha256": "cc90535770ec061864d0726bd4ea67545d8cbe84aceeb3b4a347b4b907a4d423",
+      "size_bytes": 12042
+    },
+    {
+      "path": "magic_transcript_editor/static/mark.svg",
+      "sha256": "a2e80a3a814c53dee785c82e764e45e7e742fc2cb01d4fdc801631ea8d0451e3",
+      "size_bytes": 266
+    },
+    {
+      "path": "magic_transcript_editor/static/styles.css",
+      "sha256": "2e67dd9349b8831d388149013100ae71068a7f62dbdd037a82b2153dcf588b8b",
+      "size_bytes": 37437
+    },
+    {
+      "path": "magic_transcript_editor/transcription.py",
+      "sha256": "b834823be038d7c607fdcbca80ffd46c251f0ca50ee3a92d1161e6676200e20b",
+      "size_bytes": 23973
+    }
+  ],
+  "release_archives": [
+    {
+      "archive_path": "magic-transcript-editor-linux-aarch64-app.tar.gz",
+      "archive_sha256": "60d4e355e2f499d2cebcf827beed65c280839888f8ba4d9bbb1116a557a1fc1c",
+      "archive_url": "https://github.com/magichourhq/magic-transcript-editor/releases/download/v0.1.0/magic-transcript-editor-linux-aarch64-app.tar.gz"
+    },
+    {
+      "archive_path": "magic-transcript-editor-linux-aarch64-model-pack.tar.gz",
+      "archive_sha256": "29bf5489173b49dc9ab3a650fd8b23687be0cd83c8a6d31aca4033f17c2629b3",
+      "archive_url": "https://github.com/magichourhq/magic-transcript-editor/releases/download/v0.1.0/magic-transcript-editor-linux-aarch64-model-pack.tar.gz"
+    }
+  ]
+}

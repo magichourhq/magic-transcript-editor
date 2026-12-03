@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "fixture_sha256": "e0f2f50065a8cbd9dfd3560bfb9f28443a030f1b249e2a3897c8edaf24f4565f",
+  "editorial_reference": "benchmark/target-cut-amendment.md; exact source-time target, with uncertain speech seam retained as a warning",
+  "temporary_cut": [30, 33],
+  "correction": {
+    "source_interval": [1289.26, 1289.56],
+    "recognized_text": "their",
+    "replacement": "the",
+    "verification": "Reference-supported by the contemporary quotation beginning The free software movement at https://trisquel.info/en/forum/stallman-talk (loldier, 2016-05-01, comment 5). No human listening or audio ground truth; fail if fresh recognition differs."
+  },
+  "speaker_names": {
+    "s1": "Unassigned",
+    "s2": "Nikola Danaylov",
+    "s3": "Richard Stallman"
+  },
+  "speaker_assignments": [
+    {"speaker": "s2", "source_interval": [4.84, 11.46], "verification": "Inferred question from transcript, publisher metadata and reviewed picture; not voice-confirmed"},
+    {"speaker": "s3", "source_interval": [11.55, 19.34], "verification": "Inferred beginning of answer from transcript, publisher metadata and reviewed picture; not voice-confirmed"}
+  ],
+  "retained_ranges": [[4.84, 11.48], [11.52, 121.68], [600, 689.2], [1199.4, 1294]],
+  "cut_boundary_overrides": [
+    {"contains_source_seconds": 2, "start": 0, "end": 4.84, "expected_preview_ranges": [[4.84, 6.84]]},
+    {"contains_source_seconds": 11.5, "start": 11.48, "end": 11.52, "expected_preview_ranges": [[9.48, 11.48], [11.52, 13.52]]},
+    {"contains_source_seconds": 400, "start": 121.68, "end": 600, "expected_preview_ranges": [[119.68, 121.68], [600, 602]]},
+    {"contains_source_seconds": 900, "start": 689.2, "end": 1199.4, "expected_preview_ranges": [[687.2, 689.2], [1199.4, 1201.4]], "warning": "The recovered possible We at1199.01–1199.55 overlaps the preceding token; this proposed join is not audio-confirmed."},
+    {"contains_source_seconds": 1500, "start": 1294, "end": 1800, "expected_preview_ranges": [[1292, 1294]]}
+  ],
+  "target_seconds": 300.6,
+  "target_tolerance_seconds": 0.000001,
+  "require_exact_retained_ranges": true,
+  "speaker_boundary": {
+    "source_seconds": 11.5,
+    "voice_boundary_confirmed": false,
+    "verification": "One video frame within the model-estimated separating dash11.46–11.55. Transcript, punctuation and pictures support an inferred transition only. Preview rendering is a technical check, not listening."
+  }
+}

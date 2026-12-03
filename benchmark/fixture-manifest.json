@@ -1,0 +1,75 @@
+{
+  "frozen_at_utc": "2026-12-02T08:31:15.010847+00:00",
+  "fixture": "fixture-30m.mp4",
+  "bytes": 242531388,
+  "sha256": "e0f2f50065a8cbd9dfd3560bfb9f28443a030f1b249e2a3897c8edaf24f4565f",
+  "source": "fixture-source-480p.webm",
+  "source_start_seconds": 120,
+  "source_end_seconds": 1920,
+  "source_duration_seconds": 3887.543,
+  "fixture_duration_seconds": 1800,
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "avg_frame_rate": "25/1",
+        "duration": "1800.000000"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "1800.000000"
+      }
+    ],
+    "format": {
+      "duration": "1800.000000",
+      "size": "242531388"
+    }
+  },
+  "speaker_names": [
+    "Nikola Danaylov",
+    "Richard Stallman"
+  ],
+  "target_editor": {
+    "name": "Shotcut",
+    "version": "24.02.29",
+    "verification": "not yet performed"
+  },
+  "planned_retained_ranges_seconds": [
+    [
+      0,
+      10
+    ],
+    [
+      12.5,
+      122.5
+    ],
+    [
+      600,
+      690
+    ],
+    [
+      1200,
+      1290
+    ]
+  ],
+  "planned_export_seconds": 300,
+  "boundary_candidate": {
+    "fixture_seconds": 10.975,
+    "type": "visible camera change; actual voice turn pending audio check"
+  },
+  "restore_test_seconds": [
+    30,
+    33
+  ],
+  "recognition_error_correction": "Choose first actual observed error in retained text after recognition; do not seed an artificial error."
+}

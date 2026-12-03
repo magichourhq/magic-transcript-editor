@@ -1,0 +1,152 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "55537201": {
+        "pageid": 55537201,
+        "ns": 6,
+        "title": "File:Richard Stallman on Free Software- Freedom is Worth the Inconvenience.webm",
+        "imagerepository": "local",
+        "videoinfo": [
+          {
+            "size": 810524813,
+            "width": 1920,
+            "height": 1080,
+            "duration": 3887.535,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/55537201",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-01-29 13:38:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Richard Stallman on Free Software- Freedom is Worth the Inconvenience",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Free software|Internet Hall of Fame|WebM videos|Files from external sources with reviewed licenses|Explanatory videos|Videos from YouTube|Videos of 2016|Uploaded with video2commons|Videos of Richard Stallman|Video display resolution 1920 x 1080|Videos of free software|Videos in English|Interviews with Richard Stallman|Nikola Danaylov|Videos of information privacy",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.singularityweblog.com/richard-stallman-singularity-free-software/\">https://www.singularityweblog.com/richard-stallman-singularity-free-software/</a>\n<p>Dr. Richard Stallman is an inductee of the internet hall of fame as well as the founder of the \u201cFree Software\u201d movement. In the words of Robert Gr\u00fcning \u201cRichard Stallman is like the Socrates of software, the money making colleagues are the sophists.\u201d Another member of my audience said that Stallman is like Tron \u2013 he fights for the users. Yet Richard himself disliked both characterizations and called them misleading. So I suggest you check out my Singularity 1on1 interview with Richard Stallman, learn about the Free Software movement and judge for yourself.\n</p>\nDuring our 1 hour discussion with Dr. Richard Stallman we cover a variety of interesting topics such as: the misconceptions about and definition of Free Software; why freedom is worth the inconvenience; the GNU OS and the Linux kernel; freedom, technology, innovation and ethics; free software as a political movement with elements from capitalism, socialism and anarchism; AI and the technological singularity; Moore\u2019s Law and the Law of Accelerating Returns; hacking and transhumanism; security, privacy and surveillance; free software for mobiles\u2026",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-04-01",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\"><a href=\"//commons.wikimedia.org/wiki/Commons:YouTube_files\" title=\"Commons:YouTube files\">YouTube</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/watch?v=NB8mCcLRxlg\"><bdi lang=\"\">Richard Stallman on Free Software: Freedom is Worth the Inconvenience</bdi></a> \u2013 View/save archived versions on <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/*/https://www.youtube.com/watch?v=NB8mCcLRxlg\">archive.org</a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/user/ndanaylov\">Singularity Weblog</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Singularity Weblog",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "derivatives": [
+              {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/ba/Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm/Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm.240p.vp9.webm",
+                "type": "video/webm; codecs=\"vp9, opus\"",
+                "transcodekey": "240p.vp9.webm",
+                "width": 426,
+                "height": 240,
+                "bandwidth": 175720
+              },
+              {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/ba/Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm/Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm.360p.mpeg4.mov",
+                "type": "video/quicktime; codecs=\"mp4v\"",
+                "transcodekey": "360p.mpeg4.mov",
+                "width": 640,
+                "height": 360,
+                "bandwidth": 933088
+              },
+              {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/ba/Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm/Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm.480p.vp9.webm",
+                "type": "video/webm; codecs=\"vp9, opus\"",
+                "transcodekey": "480p.vp9.webm",
+                "width": 854,
+                "height": 480,
+                "bandwidth": 430680
+              },
+              {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/ba/Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm/Richard_Stallman_on_Free_Software-_Freedom_is_Worth_the_Inconvenience.webm.1080p.vp9.webm",
+                "type": "video/webm; codecs=\"vp9, opus\"",
+                "transcodekey": "1080p.vp9.webm",
+                "width": 1920,
+                "height": 1080,
+                "bandwidth": 1474864
+              }
+            ]
+          }
+        ],
+        "revisions": [
+          {
+            "revid": 1182634002,
+            "parentid": 1180692302,
+            "timestamp": "2026-03-17T15:35:17Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=https://www.singularityweblog.com/richard-stallman-singularity-free-software/\n\nDr. Richard Stallman is an inductee of the internet hall of fame as well as the founder of the \u201cFree Software\u201d movement. In the words of Robert Gr\u00fcning \u201cRichard Stallman is like the Socrates of software, the money making colleagues are the sophists.\u201d Another member of my audience said that Stallman is like Tron \u2013 he fights for the users. Yet Richard himself disliked both characterizations and called them misleading. So I suggest you check out my Singularity 1on1 interview with Richard Stallman, learn about the Free Software movement and judge for yourself.\n\nDuring our 1 hour discussion with Dr. Richard Stallman we cover a variety of interesting topics such as: the misconceptions about and definition of Free Software; why freedom is worth the inconvenience; the GNU OS and the Linux kernel; freedom, technology, innovation and ethics; free software as a political movement with elements from capitalism, socialism and anarchism; AI and the technological singularity; Moore\u2019s Law and the Law of Accelerating Returns; hacking and transhumanism; security, privacy and surveillance; free software for mobiles\u2026}}\n|date=2016-04-01\n|source={{From YouTube|1=NB8mCcLRxlg|2=Richard Stallman on Free Software: Freedom is Worth the Inconvenience}}\n|author=[https://www.youtube.com/user/ndanaylov Singularity Weblog]\n|permission=\n|other_versions=\n|other_fields=\n}}\n\n=={{int:license-header}}==\n{{YouTube CC-BY|Singularity Weblog}}\n{{LicenseReview|site={{From YouTube|1=NB8mCcLRxlg|2=Richard Stallman on Free Software: Freedom is Worth the Inconvenience}}|user=INeverCry|date=2017-02-07}}\n\n[[Category:Interviews with Richard Stallman]]\n[[Category:Uploaded with video2commons]]\n[[Category:Video display resolution 1920 x 1080]]\n[[Category:WebM videos]]\n[[Category:Videos of Richard Stallman]]\n[[Category:Free software]]\n[[Category:Videos of free software]]\n[[Category:Explanatory videos]]\n[[Category:Nikola Danaylov]]\n[[Category:Videos in English]]\n[[Category:Videos of information privacy]]\n[[Category:Videos of 2016]]\n[[Category:Internet Hall of Fame]]"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

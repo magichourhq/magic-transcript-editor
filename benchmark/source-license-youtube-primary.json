@@ -1,0 +1,9 @@
+{
+  "retrieved_at_utc": "2026-12-02T08:28:18.634225+00:00",
+  "url": "https://www.youtube.com/watch?v=NB8mCcLRxlg",
+  "status": 200,
+  "license_label": "Creative Commons Attribution license (reuse allowed)",
+  "html_sha256": "3b71e8ab2d0a3229bf6a77f091bd548814ffd4c9b7c33ffec48d8aefdd13b2a9",
+  "metadata_row_excerpt": "metadataRowRenderer\":{\"title\":{\"runs\":[{\"text\":\"License\"}]},\"contents\":[{\"runs\":[{\"text\":\"Creative Commons Attribution license (reuse allowed)\",\"navigationEndpoint\":{\"clickTrackingParams\":\"CJoCEM2rARgBIhMIreGq5qa0mAMVt1_DAB1qEDvfygEEC9DesQ==\",\"commandMetadata\":{\"webCommandMetadata\":{\"url\":\"https://www.youtube.com/t/creative_commons\",\"webPageType\":\"WEB_PAGE_TYPE_UNKNOWN\",\"rootVe\":83769}},\"urlEndpoint\":{\"url\":\"https://www.youtube.com/t/creative_commons\"}}}]}",
+  "note": "Live publisher video page metadata confirms reuse allowed. Version 3.0 is preserved by historical 2017 Commons reviewed licensing receipt."
+}

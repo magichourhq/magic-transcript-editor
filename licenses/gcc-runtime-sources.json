@@ -1,0 +1,31 @@
+{
+  "license": "GPL-3.0-or-later WITH GCC-exception-3.1",
+  "libraries": [
+    {
+      "archive": "/usr/lib/gcc/aarch64-linux-gnu/13/libstdc++.a",
+      "archive_sha256": "9704d2aa1d2231e3c66e730a34fc75de02393c10125565b67d933d93b6937a42",
+      "package": "libstdc++-13-dev:arm64",
+      "package_version": "13.3.0-6ubuntu2~24.04.1",
+      "copyright_path": "/usr/share/doc/gcc-13-base/copyright",
+      "copyright_sha256": "08c6f3dee4c19aa1e57eb7d4ad45829b2e99656313bd07fa0922e2553f500be5"
+    },
+    {
+      "archive": "/usr/lib/gcc/aarch64-linux-gnu/13/libgcc.a",
+      "archive_sha256": "4bc354241987926aa0489ba1d925e8b10356556323307944f08209f370a28ad6",
+      "package": "libgcc-13-dev:arm64",
+      "package_version": "13.3.0-6ubuntu2~24.04.1",
+      "copyright_path": "/usr/share/doc/gcc-13-base/copyright",
+      "copyright_sha256": "08c6f3dee4c19aa1e57eb7d4ad45829b2e99656313bd07fa0922e2553f500be5"
+    },
+    {
+      "archive": "/usr/lib/gcc/aarch64-linux-gnu/13/libgcc_eh.a",
+      "archive_sha256": "ba85797b21e8eb241afccce977b0b2ca607a9764e3ae15bb966415824a8ee8a4",
+      "package": "libgcc-13-dev:arm64",
+      "package_version": "13.3.0-6ubuntu2~24.04.1",
+      "copyright_path": "/usr/share/doc/gcc-13-base/copyright",
+      "copyright_sha256": "08c6f3dee4c19aa1e57eb7d4ad45829b2e99656313bd07fa0922e2553f500be5"
+    }
+  ],
+  "exception_source": "Exact exception text extracted from the retained system package copyright file",
+  "official_reference": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/license.html"
+}
