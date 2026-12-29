@@ -88,10 +88,14 @@ python3 scripts/package_offline.py --output-dir dist
 python3 -B -m unittest discover -s tests -v
 ```
 
-FFmpeg/ffprobe and Node.js are needed for the complete synthetic media and
-JavaScript checks. Some integration checks require the separately prepared
-model pack; missing prerequisites are reported as skips. Browser automation
-scripts are development tools and have their own prerequisites.
+Install FFmpeg, ffprobe and Node.js for the synthetic media and JavaScript checks.
+The native transcription recovery tests also need Linux pidfd support, a C
+compiler available as `cc` and the C standard library headers. On Ubuntu, install
+`gcc` and `libc6-dev` for these tests.
+
+Keep the verified model pack at `model-pack/` for checks that use it. The test
+suite reports skips when a prerequisite is missing. Browser automation scripts
+have their own prerequisites.
 
 The original local build passed 415 regression tests and actual offline interview,
 audio-only, interruption-recovery and Shotcut workflows. The interview cut was
